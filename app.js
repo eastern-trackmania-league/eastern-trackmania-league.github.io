@@ -272,7 +272,10 @@ function transfers(){
 }
 const stats=items=>`<dl class="stats">${items.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>`
 const tabRow=tabs=>`<div class="tabs">${tabs.map(([key,name])=>`<button class="${(filter.tab||tabs[0][0])===key?'active':''}" aria-pressed="${(filter.tab||tabs[0][0])===key}" data-tab="${key}">${name}</button>`).join('')}</div>`
-const skinTeams=new Set(['phoenix','stingrays'])
+const skinTeams=new Set([
+ 'beacons','rebellion','anchors','stags','empire','falcons','foundry','admirals',
+ 'sentinels','royals','copperheads','herons','phoenix','gators','stingrays','vice'
+])
 const skinViews=[['side','Side view'],['top','Top view'],['angle','Three-quarter view']]
 function livery(c){
  if(!skinTeams.has(c.id))return ''
